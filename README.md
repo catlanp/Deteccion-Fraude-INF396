@@ -65,7 +65,7 @@ python -m pip install notebook ipykernel
    python -m notebook
    ```
 
-3. Abrir `main_modular.ipynb` y seleccionar el kernel correspondiente al entorno virtual creado.
+3. Abrir `main.ipynb` y seleccionar el kernel correspondiente al entorno virtual creado.
 4. Ejecutar todas las celdas en orden mediante **Run All**.
 5. Los resultados, tablas y gráficos se visualizarán directamente en el notebook.
 
